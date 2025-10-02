@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vuln-finder"
+version = "0.1.0"
+description = "Automatic finder of potential vulnerabilities in binaries"
+authors = [{name="Author", email="author@example.com"}]
+dependencies = ["r2pipe", "rich"]
